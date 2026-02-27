@@ -1,0 +1,15 @@
+{
+    "Version": {
+        "Major": 1,
+        "Minor": 0,
+        "Patch": 0
+    },
+    "Enabled": false,
+    "Address": "0.0.0.0",
+    "Port": 17993,
+    "Cors": {
+        "Comment": "Do not change those unless you know what you are doing!",
+        "Allowed-Origins": "*",
+        "Max-Age": 86400
+    }
+}

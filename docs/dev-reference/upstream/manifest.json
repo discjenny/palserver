@@ -1,0 +1,152 @@
+[
+    {
+        "id":  "palworld-mod",
+        "type":  "official",
+        "url":  "https://tech.palworldgame.com/settings-and-operation/mod",
+        "fetched_at_utc":  "2026-02-27T21:27:57.8276023Z",
+        "resolved_url":  "https://tech.palworldgame.com/settings-and-operation/mod/",
+        "status":  "ok",
+        "error":  null,
+        "file":  "C:\\Users\\jenni\\palworld\\docs\\dev-reference\\upstream\\official-palworld-mod.html"
+    },
+    {
+        "id":  "palworld-pvp",
+        "type":  "official",
+        "url":  "https://tech.palworldgame.com/settings-and-operation/pvp",
+        "fetched_at_utc":  "2026-02-27T21:27:57.8276023Z",
+        "resolved_url":  "https://tech.palworldgame.com/settings-and-operation/pvp/",
+        "status":  "ok",
+        "error":  null,
+        "file":  "C:\\Users\\jenni\\palworld\\docs\\dev-reference\\upstream\\official-palworld-pvp.html"
+    },
+    {
+        "id":  "palworld-config",
+        "type":  "official",
+        "url":  "https://tech.palworldgame.com/settings-and-operation/configuration",
+        "fetched_at_utc":  "2026-02-27T21:27:57.8276023Z",
+        "resolved_url":  "https://tech.palworldgame.com/settings-and-operation/configuration/",
+        "status":  "ok",
+        "error":  null,
+        "file":  "C:\\Users\\jenni\\palworld\\docs\\dev-reference\\upstream\\official-palworld-config.html"
+    },
+    {
+        "id":  "palworld-commands",
+        "type":  "official",
+        "url":  "https://tech.palworldgame.com/settings-and-operation/commands",
+        "fetched_at_utc":  "2026-02-27T21:27:57.8276023Z",
+        "resolved_url":  "https://tech.palworldgame.com/settings-and-operation/commands/",
+        "status":  "ok",
+        "error":  null,
+        "file":  "C:\\Users\\jenni\\palworld\\docs\\dev-reference\\upstream\\official-palworld-commands.html"
+    },
+    {
+        "id":  "palworld-rest-api",
+        "type":  "official",
+        "url":  "https://tech.palworldgame.com/api/rest-api/palwold-rest-api",
+        "fetched_at_utc":  "2026-02-27T21:27:57.8276023Z",
+        "resolved_url":  "https://tech.palworldgame.com/api/rest-api/palwold-rest-api/",
+        "status":  "ok",
+        "error":  null,
+        "file":  "C:\\Users\\jenni\\palworld\\docs\\dev-reference\\upstream\\official-palworld-rest-api.html"
+    },
+    {
+        "id":  "ue4ss-docs-home",
+        "type":  "official",
+        "url":  "https://docs.ue4ss.com",
+        "fetched_at_utc":  "2026-02-27T21:27:57.8276023Z",
+        "resolved_url":  "https://docs.ue4ss.com",
+        "status":  "ok",
+        "error":  null,
+        "file":  "C:\\Users\\jenni\\palworld\\docs\\dev-reference\\upstream\\official-ue4ss-docs-home.html"
+    },
+    {
+        "id":  "ue4ss-lua-mod",
+        "type":  "official",
+        "url":  "https://docs.ue4ss.com/dev/guides/creating-a-lua-mod.html",
+        "fetched_at_utc":  "2026-02-27T21:27:57.8276023Z",
+        "resolved_url":  "https://docs.ue4ss.com/dev/guides/creating-a-lua-mod.html",
+        "status":  "ok",
+        "error":  null,
+        "file":  "C:\\Users\\jenni\\palworld\\docs\\dev-reference\\upstream\\official-ue4ss-lua-mod.html"
+    },
+    {
+        "id":  "ue4ss-cpp-mod",
+        "type":  "official",
+        "url":  "https://docs.ue4ss.com/dev/guides/creating-a-c++-mod.html",
+        "fetched_at_utc":  "2026-02-27T21:27:57.8276023Z",
+        "resolved_url":  "https://docs.ue4ss.com/dev/guides/creating-a-c++-mod.html",
+        "status":  "ok",
+        "error":  null,
+        "file":  "C:\\Users\\jenni\\palworld\\docs\\dev-reference\\upstream\\official-ue4ss-cpp-mod.html"
+    },
+    {
+        "id":  "ue4ss-registerhook",
+        "type":  "official",
+        "url":  "https://docs.ue4ss.com/dev/lua-api/global-functions/registerhook.html",
+        "fetched_at_utc":  "2026-02-27T21:27:57.8276023Z",
+        "resolved_url":  "https://docs.ue4ss.com/dev/lua-api/global-functions/registerhook.html",
+        "status":  "ok",
+        "error":  null,
+        "file":  "C:\\Users\\jenni\\palworld\\docs\\dev-reference\\upstream\\official-ue4ss-registerhook.html"
+    },
+    {
+        "id":  "ue4ss-releases",
+        "type":  "official",
+        "url":  "https://github.com/UE4SS-RE/RE-UE4SS/releases",
+        "fetched_at_utc":  "2026-02-27T21:27:57.8276023Z",
+        "resolved_url":  "https://github.com/UE4SS-RE/RE-UE4SS/releases",
+        "status":  "ok",
+        "error":  null,
+        "file":  "C:\\Users\\jenni\\palworld\\docs\\dev-reference\\upstream\\official-ue4ss-releases.html"
+    },
+    {
+        "id":  "ue4ss-palworld-experimental",
+        "type":  "community",
+        "url":  "https://github.com/Okaetsu/RE-UE4SS/releases/tag/experimental-palworld",
+        "fetched_at_utc":  "2026-02-27T21:27:57.8276023Z",
+        "resolved_url":  "https://github.com/Okaetsu/RE-UE4SS/releases/tag/experimental-palworld",
+        "status":  "ok",
+        "error":  null,
+        "file":  "C:\\Users\\jenni\\palworld\\docs\\dev-reference\\upstream\\community-ue4ss-palworld-experimental.html"
+    },
+    {
+        "id":  "paldefender-repo",
+        "type":  "official",
+        "url":  "https://github.com/Ultimeit/PalDefender",
+        "fetched_at_utc":  "2026-02-27T21:27:57.8276023Z",
+        "resolved_url":  "https://github.com/Ultimeit/PalDefender",
+        "status":  "ok",
+        "error":  null,
+        "file":  "C:\\Users\\jenni\\palworld\\docs\\dev-reference\\upstream\\official-paldefender-repo.html"
+    },
+    {
+        "id":  "paldefender-releases",
+        "type":  "official",
+        "url":  "https://github.com/Ultimeit/palguard/releases",
+        "fetched_at_utc":  "2026-02-27T21:27:57.8276023Z",
+        "resolved_url":  "https://github.com/Ultimeit/palguard/releases",
+        "status":  "ok",
+        "error":  null,
+        "file":  "C:\\Users\\jenni\\palworld\\docs\\dev-reference\\upstream\\official-paldefender-releases.html"
+    },
+    {
+        "id":  "palschema-docs",
+        "type":  "community",
+        "url":  "https://okaetsu.github.io/PalSchema/docs/gettingstarted",
+        "fetched_at_utc":  "2026-02-27T21:27:57.8276023Z",
+        "resolved_url":  "https://okaetsu.github.io/PalSchema/docs/gettingstarted",
+        "status":  "ok",
+        "error":  null,
+        "file":  "C:\\Users\\jenni\\palworld\\docs\\dev-reference\\upstream\\community-palschema-docs.html"
+    },
+    {
+        "id":  "palworld-modding-kit",
+        "type":  "community",
+        "url":  "https://github.com/localcc/PalworldModdingKit",
+        "fetched_at_utc":  "2026-02-27T21:27:57.8276023Z",
+        "resolved_url":  "https://github.com/localcc/PalworldModdingKit",
+        "status":  "ok",
+        "error":  null,
+        "file":  "C:\\Users\\jenni\\palworld\\docs\\dev-reference\\upstream\\community-palworld-modding-kit.html"
+    }
+]

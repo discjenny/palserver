@@ -1,0 +1,653 @@
+<!DOCTYPE HTML>
+<html lang="en" class="light sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>Home - UE4SS Documentation</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="favicon-8114d1fc.png">
+        <link rel="stylesheet" href="css/variables-8adf115d.css">
+        <link rel="stylesheet" href="css/general-2459343d.css">
+        <link rel="stylesheet" href="css/chrome-ae938929.css">
+        <link rel="stylesheet" href="css/print-9e4910d8.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+        <link rel="stylesheet" href="css/custom-161e03dd.css">
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "";
+            const default_light_theme = "light";
+            const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "searchindex-c46e8f47.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="toc-d2330d8f.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('light')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">UE4SS Documentation</h1>
+
+                    <div class="right-buttons">
+                        <a href="print.html" title="Print this book" aria-label="Print this book">
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <h1 id="unreal-engine-45-scripting-system"><a class="header" href="#unreal-engine-45-scripting-system">Unreal Engine 4/5 Scripting System</a></h1>
+<p>Lua scripting system platform, C++ Modding API, SDK generator, blueprint mod loader, live property editor and other dumping utilities for UE4/5 games.</p>
+<h2 id="major-features"><a class="header" href="#major-features">Major features</a></h2>
+<ul>
+<li><a href="lua-api.html">Lua Scripting API</a>: Write lua mods based on the UE object system</li>
+<li><a href="feature-overview/blueprint-modloader.html">Blueprint Modloading</a>: Spawn blueprint mods automatically without editing/replacing game files</li>
+<li><a href="guides/creating-a-c%2B%2B-mod.html">C++ Modding API</a>: Write C++ mods based on the UE object system</li>
+<li><a href="feature-overview/live-view.html">Live Property Viewer and Editor</a>: Search, view, edit &amp; watch the properties of every loaded object, great for debugging mods or figuring out how values are changed during runtime</li>
+<li><a href="feature-overview/dumpers.html#unreal-header-tool-uht-dumper">UHT Dumper</a>: Generate Unreal Header Tool compatible C++ headers for creating a mirror .uproject for your game</li>
+<li><a href="feature-overview/dumpers.html#c-header-generator">C++ Header Dumper</a>: Generate standard C++ headers from reflected classes and blueprints, with offsets</li>
+<li><a href="feature-overview/universal-mods.html">Universal UE Mods</a>: Unlock the game console and other universal mods</li>
+<li><a href="feature-overview/dumpers.html#usmap-dumper">Dumpers for File Parsing</a>: Generate <code>.usmap</code> mapping files for unversioned properties</li>
+<li><a href="feature-overview/dumpers.html#umap-recreation-dumper">UMAP Recreation Dumper</a>: Dump all loaded actors to file to generate <code>.umaps</code> in-editor</li>
+<li>Other Features, including <a href="feature-overview/experimental.html">Experimental</a> features at times</li>
+</ul>
+<h2 id="targeting-ue-versions-from-412-to-57"><a class="header" href="#targeting-ue-versions-from-412-to-57">Targeting UE Versions: From 4.12 To 5.7</a></h2>
+<p>The goal of UE4SS is not to be a plug-n-play solution that always works with every game.
+The goal is to have an underlying system that works for most games.
+You may need to update AOBs on your own, and there’s a guide for that below.</p>
+<h2 id="basic-installation"><a class="header" href="#basic-installation">Basic Installation</a></h2>
+<p>The easiest installation is via downloading the non-dev version of the latest non-experimental build from <a href="https://github.com/UE4SS-RE/RE-UE4SS/releases/latest">Releases</a> and extracting the zip content to <code>{game directory}/GameName/Binaries/Win64/</code>.</p>
+<p>If your game is in the custom config list, extract the contents from the relevant folder to <code>Win64</code> as well.</p>
+<p>If you are planning on doing mod development using UE4SS, you can do the same as above but download the zDEV version instead.</p>
+<h3 id="command-line-options"><a class="header" href="#command-line-options">Command Line Options</a></h3>
+<p>If RE-UE4SS is installed via proxy DLL, the following command line options are available:</p>
+<ul>
+<li><code>--disable-ue4ss</code> - Temporarily disable UE4SS without uninstalling by launching the game with this argument.</li>
+<li><code>--ue4ss-path &lt;path&gt;</code> - Specify a custom path to UE4SS.dll. Supports both absolute paths (e.g., <code>C:\custom\UE4SS.dll</code>) and relative paths (e.g., <code>dev\builds\UE4SS.dll</code> relative to the game executable directory). Useful for testing different UE4SS builds without modifying installation files.</li>
+</ul>
+<h3 id="environment-variables"><a class="header" href="#environment-variables">Environment Variables</a></h3>
+<p>RE-UE4SS supports the following environment variables:</p>
+<ul>
+<li><code>UE4SS_MODS_PATHS</code> - Semicolon-separated list of additional mods directories to load. Paths are processed in reverse order (first entry has highest priority), similar to the <code>PATH</code> variable. Example: <code>C:\SharedMods;D:\GameMods;E:\TestMods</code>.</li>
+</ul>
+<h2 id="links"><a class="header" href="#links">Links</a></h2>
+<p><a href="installation-guide.html">Full installation guide</a></p>
+<p><a href="guides/fixing-compatibility-problems.html">Fixing compatibility problems</a></p>
+<p><a href="lua-api.html">Lua API - Overview</a></p>
+<p><a href="guides/generating-uht-compatible-headers.html">Generating UHT compatible headers</a></p>
+<p><a href="custom-game-configs.html">Custom Game Configs</a></p>
+<p><a href="https://www.youtube.com/watch?v=fB3yT85XhVA">Creating Compatible Blueprint Mods</a></p>
+<p><a href="https://discord.gg/7qhRGHF9Tt">UE4SS Discord Server Invite</a></p>
+<p><a href="https://discord.gg/unreal-engine-modding-876613187204685934">Unreal Engine Modding Discord Server Invite</a></p>
+<h2 id="build-requirements"><a class="header" href="#build-requirements">Build requirements</a></h2>
+<ul>
+<li>A computer running Windows.
+<ul>
+<li>Linux support might happen at some point but not soon.</li>
+</ul>
+</li>
+<li>A version of MSVC that supports C++23:
+<ul>
+<li>MSVC toolset version &gt;= 14.43.0</li>
+<li>MSVC version &gt;= 19.43</li>
+<li>Visual Studio version &gt;= 17.13</li>
+<li>More compilers will hopefully be supported in the future.</li>
+</ul>
+</li>
+<li><a href="https://www.rust-lang.org/tools/install">Rust toolchain &gt;= 1.73.0</a></li>
+<li><a href="https://cmake.org/download/">CMake &gt;= 3.22</a></li>
+<li>A build system: either <a href="https://ninja-build.org/">Ninja</a> or MSVC (included with Visual Studio)</li>
+</ul>
+<h2 id="build-instructions"><a class="header" href="#build-instructions">Build instructions</a></h2>
+<ol>
+<li>Clone the repo.</li>
+<li>Execute this command: <code>git submodule update --init --recursive</code>
+Make sure your Github account is linked to your Epic Games account for UE source access.
+Do not use the <code>--remote</code> option because that will force third-party dependencies to update to the latest commit, and that can break things.
+You will need your github account to be linked to an Epic games account to pull the Unreal pseudo code submodule.</li>
+</ol>
+<p>There are several different ways you can build UE4SS.</p>
+<h2 id="building-from-cli"><a class="header" href="#building-from-cli">Building from CLI</a></h2>
+<h3 id="build-modes"><a class="header" href="#build-modes">Build Modes</a></h3>
+<p>The build modes are structured as follows: <code>&lt;Target&gt;__&lt;Config&gt;__&lt;Platform&gt;</code></p>
+<p>Currently supported options for these are:</p>
+<ul>
+<li>
+<p><code>Target</code></p>
+<ul>
+<li><code>Game</code> - for regular games on UE versions greater than UE 4.21</li>
+<li><code>LessEqual421</code> - for regular games on UE versions less than or equal to UE 4.21</li>
+<li><code>CasePreserving</code> - for games built with case preserving enabled</li>
+</ul>
+</li>
+<li>
+<p><code>Config</code></p>
+<ul>
+<li><code>Dev</code> - development build</li>
+<li><code>Debug</code> - debug build</li>
+<li><code>Shipping</code> - shipping(release) build</li>
+<li><code>Test</code> - build for tests</li>
+</ul>
+</li>
+<li>
+<p><code>Platform</code></p>
+<ul>
+<li><code>Win64</code> - 64-bit windows</li>
+</ul>
+</li>
+</ul>
+<h3 id="basic-build-commands"><a class="header" href="#basic-build-commands">Basic Build Commands</a></h3>
+<p>To build UE4SS with CMake, use the following commands:</p>
+<pre><code class="language-bash"># Configure with Ninja (recommended for faster builds, single-configuration)
+cmake -B build_cmake_Game__Shipping__Win64 -G Ninja -DCMAKE_BUILD_TYPE=Game__Shipping__Win64
+
+# Build with Ninja
+cmake --build build_cmake_Game__Shipping__Win64
+
+# Or configure with MSVC (multi-configuration, allows switching configs without reconfiguring)
+cmake -B build_cmake_Game__Shipping__Win64 -G "Visual Studio 17 2022"
+
+# Build with MSVC (requires --config flag)
+cmake --build build_cmake_Game__Shipping__Win64 --config Game__Shipping__Win64
+</code></pre>
+<h3 id="configuration-options"><a class="header" href="#configuration-options">Configuration Options</a></h3>
+<p>CMake allows you to configure various build options. Here are some useful options:</p>
+<h4 id="proxy-path"><a class="header" href="#proxy-path">Proxy Path</a></h4>
+<p>By default, UE4SS generates a proxy based on <code>C:\Windows\System32\dwmapi.dll</code>. To change this, set the CMake variable:</p>
+<pre><code class="language-bash">cmake -B build -DUE4SS_PROXY_PATH="&lt;path to proxy dll&gt;" -DCMAKE_BUILD_TYPE=Game__Shipping__Win64
+</code></pre>
+<h4 id="profiler-flavor"><a class="header" href="#profiler-flavor">Profiler Flavor</a></h4>
+<p>By default, UE4SS has profiling disabled (<code>None</code>). To enable profiling, you need both a profiler flavor AND a build configuration that includes STATS:</p>
+<pre><code class="language-bash"># STATS are enabled by default in Dev and Test builds
+cmake -B build -DPROFILER_FLAVOR=&lt;Tracy|Superluminal|None&gt; -DCMAKE_BUILD_TYPE=Game__Dev__Win64
+</code></pre>
+<blockquote class="blockquote-tag blockquote-tag-note">
+<p class="blockquote-tag-title"><svg viewbox="0 0 16 16" width="18" height="18"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg>Note</p>
+<p>Profiling requires STATS support. By default, <code>Dev</code> and <code>Test</code> configurations include STATS, while <code>Shipping</code> and <code>Debug</code> do not. You can manually enable STATS for any configuration by adding compile definitions:</p>
+<pre><code class="language-bash">cmake -B build -DPROFILER_FLAVOR=Tracy -DCMAKE_BUILD_TYPE=Game__Shipping__Win64 -DCMAKE_CXX_FLAGS="-DSTATS"
+</code></pre>
+</blockquote>
+<h3 id="helpful-cmake-commands"><a class="header" href="#helpful-cmake-commands">Helpful CMake Commands</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Command</th><th>Description</th></tr>
+</thead>
+<tbody>
+<tr><td><code>cmake -B &lt;build_dir&gt; -G &lt;generator&gt;</code></td><td>Configure the project with a specific generator (Ninja or “Visual Studio 17 2022”)</td></tr>
+<tr><td><code>cmake --build &lt;build_dir&gt;</code></td><td>Build with Ninja (single-config generator)</td></tr>
+<tr><td><code>cmake --build &lt;build_dir&gt; --config &lt;mode&gt;</code></td><td>Build with MSVC (multi-config generator, <code>--config</code> required)</td></tr>
+<tr><td><code>cmake --build &lt;build_dir&gt; --clean-first</code></td><td>Clean and rebuild (add <code>--config &lt;mode&gt;</code> for MSVC)</td></tr>
+<tr><td><code>cmake --build &lt;build_dir&gt; --target &lt;target&gt;</code></td><td>Build a specific target (add <code>--config &lt;mode&gt;</code> for MSVC)</td></tr>
+<tr><td><code>cmake --build &lt;build_dir&gt; --verbose</code></td><td>Build with verbose output (add <code>--config &lt;mode&gt;</code> for MSVC)</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="opening-in-an-ide"><a class="header" href="#opening-in-an-ide">Opening in an IDE</a></h3>
+<h4 id="visual-studio"><a class="header" href="#visual-studio">Visual Studio</a></h4>
+<p>CMake has built-in support for generating Visual Studio solutions:</p>
+<pre><code class="language-bash">cmake -B build -G "Visual Studio 17 2022"
+</code></pre>
+<p>Then open the generated <code>.sln</code> file in the <code>build</code> directory.</p>
+<p>Alternatively, Visual Studio 2022 has native CMake support - you can open the folder directly in Visual Studio and it will automatically detect the CMakeLists.txt file.</p>
+<h4 id="clion--other-cmake-ides"><a class="header" href="#clion--other-cmake-ides">CLion / Other CMake IDEs</a></h4>
+<p>Most modern IDEs (CLion, Visual Studio Code with CMake Tools, etc.) have native CMake support. Simply open the project folder and the IDE will automatically detect and configure the CMake project.</p>
+<p>Note that you should also commit &amp; push the submodules that you’ve updated if the reason why you updated was not because someone else pushed an update, and you’re just catching up to it.</p>
+<h3 id="cross-compiling-windows-binaries-on-linux"><a class="header" href="#cross-compiling-windows-binaries-on-linux">Cross-Compiling Windows Binaries on Linux</a></h3>
+<p>UE4SS supports cross-compilation from Linux to Windows using two approaches: <strong>xwin</strong> (recommended) or <strong>msvc-wine</strong>.</p>
+<h4 id="prerequisites-for-all-cross-compilation"><a class="header" href="#prerequisites-for-all-cross-compilation">Prerequisites for All Cross-Compilation</a></h4>
+<ul>
+<li><a href="https://www.rust-lang.org/tools/install">Rust toolchain &gt;= 1.73.0</a> with the <code>x86_64-pc-windows-msvc</code> target:
+<pre><code class="language-bash">rustup target add x86_64-pc-windows-msvc
+</code></pre>
+</li>
+<li><a href="https://cmake.org/download/">CMake &gt;= 3.22</a></li>
+<li><a href="https://ninja-build.org/">Ninja build system</a></li>
+</ul>
+<h4 id="option-1-cross-compiling-with-xwin-recommended"><a class="header" href="#option-1-cross-compiling-with-xwin-recommended">Option 1: Cross-Compiling with xwin (Recommended)</a></h4>
+<p><strong>xwin</strong> downloads and packages the Microsoft CRT headers/libraries and Windows SDK headers/libraries needed for cross-compilation, without requiring a Windows installation.</p>
+<h5 id="prerequisites"><a class="header" href="#prerequisites">Prerequisites</a></h5>
+<ul>
+<li>LLVM/Clang with Windows target support:
+<pre><code class="language-bash"># On Ubuntu/Debian
+sudo apt install clang lld llvm
+
+# On Arch Linux
+sudo pacman -S clang lld llvm
+</code></pre>
+</li>
+<li><a href="https://github.com/Jake-Shadle/xwin">xwin</a>:
+<pre><code class="language-bash">cargo install xwin
+</code></pre>
+</li>
+</ul>
+<h5 id="setup"><a class="header" href="#setup">Setup</a></h5>
+<ol>
+<li>
+<p>Download the Microsoft tools and SDK using xwin (this only needs to be done once):</p>
+<pre><code class="language-bash">xwin --accept-license splat --output ~/.xwin
+</code></pre>
+<p>This will download approximately 300MB and can take a few minutes.</p>
+</li>
+<li>
+<p>Set the XWIN_DIR environment variable:</p>
+<pre><code class="language-bash">export XWIN_DIR=~/.xwin
+</code></pre>
+</li>
+</ol>
+<h5 id="building-manually-with-cmake"><a class="header" href="#building-manually-with-cmake">Building Manually with CMake</a></h5>
+<pre><code class="language-bash"># Configure with xwin-clang-cl toolchain (uses clang with MSVC-compatible flags)
+XWIN_DIR=~/.xwin cmake -B build_xwin \
+  -G Ninja \
+  -DCMAKE_BUILD_TYPE=Game__Shipping__Win64 \
+  -DCMAKE_TOOLCHAIN_FILE=cmake/toolchains/xwin-clang-cl-toolchain.cmake
+
+# Or use xwin-clang toolchain (uses clang with GNU-style flags)
+XWIN_DIR=~/.xwin cmake -B build_xwin \
+  -G Ninja \
+  -DCMAKE_BUILD_TYPE=Game__Shipping__Win64 \
+  -DCMAKE_TOOLCHAIN_FILE=cmake/toolchains/xwin-clang-toolchain.cmake
+
+# Build
+cmake --build build_xwin
+</code></pre>
+<h5 id="building-with-buildsh-script"><a class="header" href="#building-with-buildsh-script">Building with build.sh Script</a></h5>
+<pre><code class="language-bash"># Set XWIN_DIR
+export XWIN_DIR=~/.xwin
+
+# Build with xwin-clang-cl
+./tools/buildscripts/build.sh --toolchain xwin-clang-cl
+
+# Or build with xwin-clang
+./tools/buildscripts/build.sh --toolchain xwin-clang
+
+# Build specific configuration
+./tools/buildscripts/build.sh --toolchain xwin-clang-cl --build-config Game__Debug__Win64
+
+# Clean build with verbose output
+./tools/buildscripts/build.sh --toolchain xwin-clang-cl --clean --verbose
+</code></pre>
+<h4 id="option-2-cross-compiling-with-msvc-wine"><a class="header" href="#option-2-cross-compiling-with-msvc-wine">Option 2: Cross-Compiling with msvc-wine</a></h4>
+<p><strong>msvc-wine</strong> uses actual MSVC tools running under Wine. This provides maximum compatibility but requires more setup.</p>
+<h5 id="prerequisites-1"><a class="header" href="#prerequisites-1">Prerequisites</a></h5>
+<ul>
+<li>Wine:
+<pre><code class="language-bash"># On Ubuntu/Debian
+sudo apt install wine wine64 winbind
+
+# On Arch Linux
+sudo pacman -S wine samba
+</code></pre>
+</li>
+<li><a href="https://github.com/mstorsjo/msvc-wine">msvc-wine</a> - Follow their installation guide to install MSVC tools</li>
+<li>Clang (for wine-clang-cl mode) or use MSVC’s cl.exe (for wine-msvc mode)</li>
+</ul>
+<h5 id="setup-1"><a class="header" href="#setup-1">Setup</a></h5>
+<ol>
+<li>
+<p>Install msvc-wine following the <a href="https://github.com/mstorsjo/msvc-wine#installation">official instructions</a>.
+By default, this installs to <code>~/my_msvc/opt/msvc</code>.</p>
+</li>
+<li>
+<p>Make sure the msvc-wine tools are in your PATH:</p>
+<pre><code class="language-bash">export PATH="$HOME/my_msvc/opt/msvc/bin/x64:$PATH"
+</code></pre>
+</li>
+<li>
+<p>Set the Wine prefix (optional):</p>
+<pre><code class="language-bash">export WINE_PREFIX=~/.wine
+</code></pre>
+</li>
+</ol>
+<h5 id="building-manually-with-cmake-1"><a class="header" href="#building-manually-with-cmake-1">Building Manually with CMake</a></h5>
+<pre><code class="language-bash"># Configure with wine-clang-cl toolchain (clang-cl under wine)
+cmake -B build_wine \
+  -G Ninja \
+  -DCMAKE_BUILD_TYPE=Game__Shipping__Win64 \
+  -DCMAKE_TOOLCHAIN_FILE=cmake/toolchains/wine-clang-cl-toolchain.cmake
+
+# Or use wine-msvc toolchain (MSVC cl.exe under wine)
+cmake -B build_wine \
+  -G Ninja \
+  -DCMAKE_BUILD_TYPE=Game__Shipping__Win64 \
+  -DCMAKE_TOOLCHAIN_FILE=cmake/toolchains/wine-msvc-toolchain.cmake
+
+# Build
+cmake --build build_wine
+</code></pre>
+<h5 id="building-with-buildsh-script-1"><a class="header" href="#building-with-buildsh-script-1">Building with build.sh Script</a></h5>
+<pre><code class="language-bash"># Build with wine-clang-cl
+./tools/buildscripts/build.sh --toolchain wine-clang-cl
+
+# Or build with wine-msvc
+./tools/buildscripts/build.sh --toolchain wine-msvc
+
+# Build specific configuration
+./tools/buildscripts/build.sh --toolchain wine-clang-cl --build-config Game__Debug__Win64
+</code></pre>
+<h4 id="build-output"><a class="header" href="#build-output">Build Output</a></h4>
+<p>Cross-compiled binaries will be in the build directory under <code>&lt;BuildMode&gt;/bin/</code>:</p>
+<pre><code>build_xwin_Game__Shipping__Win64/
+└── Game__Shipping__Win64/
+    └── bin/
+        ├── UE4SS.dll
+        ├── dwmapi.dll  (proxy DLL)
+        └── ... (other files)
+</code></pre>
+<h3 id="debugging-under-wine"><a class="header" href="#debugging-under-wine">Debugging Under Wine</a></h3>
+<p>When using wine-based toolchains, you can debug crashes and issues using Wine’s debugger.</p>
+<h4 id="using-winedbg"><a class="header" href="#using-winedbg">Using winedbg</a></h4>
+<pre><code class="language-bash"># Debug a running program
+winedbg ./path/to/game.exe
+
+# Debug a crash dump
+winedbg crash_2024_12_26_07_39_15.dmp
+</code></pre>
+<h4 id="important-notes-for-debugging"><a class="header" href="#important-notes-for-debugging">Important Notes for Debugging</a></h4>
+<ul>
+<li>Debug symbols (.pdb files) are <strong>not</strong> stored in minidump files</li>
+<li>You <strong>must</strong> have the exact same .pdb file that corresponds to the .dll that crashed</li>
+<li>The easiest way to ensure matching symbols:
+<ol>
+<li>Note the git commit hash when you built UE4SS</li>
+<li>When debugging a crash, checkout that exact commit</li>
+<li>Rebuild to generate matching .pdb files</li>
+<li>Then debug the minidump</li>
+</ol>
+</li>
+</ul>
+<h4 id="tips"><a class="header" href="#tips">Tips</a></h4>
+<ul>
+<li>Set <code>WINEDEBUG=-all</code> to reduce Wine’s debug output during builds (already done by build.sh)</li>
+<li>If you encounter “access denied” errors, ensure you have <code>winbind</code> or <code>samba</code> installed</li>
+<li>PDB files are generated in the same directory as the DLL files</li>
+</ul>
+<h2 id="updating-git-submodules"><a class="header" href="#updating-git-submodules">Updating git submodules</a></h2>
+<p>If you want to update git submodules, you do so one of three ways:</p>
+<ol>
+<li>You can execute <code>git submodule update --init --recursive</code> to update all submodules.</li>
+<li>You can also choose to update submodules one by one, by executing <code>git submodule update --init --recursive deps/&lt;first-or-third&gt;/&lt;Repo&gt;</code>.
+Do not use the <code>--remote</code> option unless you actually want to update to the latest commit.</li>
+<li>If you would rather pick a specific commit or branch to update a submodule to then <code>cd</code> into the submodule directory for that dependency and execute <code>git checkout &lt;branch name or commit&gt;</code>.
+The main dependency you might want to update from time to time is <code>deps/first/Unreal</code>.</li>
+</ol>
+<h2 id="credits"><a class="header" href="#credits">Credits</a></h2>
+<p>All contributors since the project became open source: https://github.com/UE4SS-RE/RE-UE4SS/graphs/contributors</p>
+<ul>
+<li><strong>Original Creator</strong> The original creator no longer wishes to be involved in or connected to  this project.  Please respect their wishes, and avoid using their past usernames in connection with this project.</li>
+<li><a href="https://github.com/Archengius/"><strong>Archengius</strong></a>
+<ul>
+<li>UHT compatible header generator</li>
+</ul>
+</li>
+<li><strong>CasualGamer</strong>
+<ul>
+<li>Injector code &amp; aob scanner is heavily based on his work, 90% of that code is his.</li>
+</ul>
+</li>
+<li><strong>SunBeam</strong>
+<ul>
+<li>Extra signature for function ‘GetFullName’ for UE4.25.</li>
+<li>Regex to check for proper signature format when loaded from ini.</li>
+<li>Lots and lots of work on signatures</li>
+</ul>
+</li>
+<li><strong>tomsa</strong>
+<ul>
+<li>const char* to vector&lt;int&gt; converter
+<ul>
+<li>tomsa: Idea &amp; most of the code</li>
+<li>Original Creator: Nibblet support</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>boop</strong> / <strong>usize</strong>
+<ul>
+<li>New UFunction hook method</li>
+</ul>
+</li>
+<li><a href="https://github.com/RussellJerome"><strong>RussellJ</strong></a>
+<ul>
+<li>Blueprint Modloader inspiration</li>
+</ul>
+</li>
+<li><a href="https://github.com/narknon"><strong>Narknon</strong></a>
+<ul>
+<li>Certain features and maintenance/rehosting of the project</li>
+</ul>
+</li>
+<li><strong>DeadMor0z</strong>
+<ul>
+<li>Certain features and Lua updates/maintenance</li>
+</ul>
+</li>
+<li><a href="https://github.com/OutTheShade/UnrealMappingsDumper"><strong>OutTheShade</strong></a>
+<ul>
+<li>Unreal Mappings (USMAP) Generator</li>
+</ul>
+</li>
+<li><strong>DmgVol</strong>
+<ul>
+<li>Inspiration for map dumper</li>
+</ul>
+</li>
+<li><a href="https://github.com/Buckminsterfullerene02/"><strong>Buckminsterfullerene</strong></a>
+<ul>
+<li>Rewriting the documentation, various fixes</li>
+</ul>
+</li>
+<li><strong>trumank</strong>
+<ul>
+<li>Lua bindings generator, various fixes, automation &amp; improvements</li>
+</ul>
+</li>
+<li><strong>localcc</strong>
+<ul>
+<li>C++ API</li>
+</ul>
+</li>
+</ul>
+<h2 id="thanks-to-everyone-who-helped-with-testing"><a class="header" href="#thanks-to-everyone-who-helped-with-testing">Thanks to everyone who helped with testing</a></h2>
+<ul>
+<li>GreenHouse</li>
+<li>Otis_Inf</li>
+<li>SunBeam</li>
+<li>Motoson</li>
+<li>hooter</li>
+<li>Synopis</li>
+<li>Buckminsterfullerene</li>
+</ul>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+
+                            <a rel="next prefetch" href="feature-overview/blueprint-modloader.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+
+                    <a rel="next prefetch" href="feature-overview/blueprint-modloader.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    </a>
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="elasticlunr-ef4e11c1.min.js"></script>
+        <script src="mark-09e88c2c.min.js"></script>
+        <script src="searcher-c2a407aa.js"></script>
+
+        <script src="clipboard-1626706a.min.js"></script>
+        <script src="highlight-abc7f01d.js"></script>
+        <script src="book-a0b12cfe.js"></script>
+
+        <!-- Custom JS scripts -->
+        <script src="mermaid-eefea253.min.js"></script>
+        <script src="mermaid-init-ccf746f1.js"></script>
+
+
+
+    </div>
+    </body>
+</html>

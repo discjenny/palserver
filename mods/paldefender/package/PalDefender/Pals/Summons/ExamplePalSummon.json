@@ -1,0 +1,25 @@
+{
+    "PalTemplate": "ExamplePalTemplate.json",
+    "Uncapturable": true,
+    "X": 230,
+    "Y": -486,
+    "Z": 4097,
+    "DisableStatuses": [
+        "DrownCheck",
+        "Poison",
+        "Stun",
+        "Coma",
+        "Sleep",
+        "Overwork",
+        "Drown",
+        "FallDamage",
+        "LavaDamage",
+        "Burn",
+        "Wetness",
+        "Freeze",
+        "Electrical",
+        "Muddy",
+        "IvyCling",
+        "Darkness"
+    ]
+}
