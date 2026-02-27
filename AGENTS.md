@@ -7,7 +7,7 @@ Current baseline: UE4SS experimental/prerelease channel (not legacy 3.0.1 stable
 - `scripts/`: deployment, launch, and firewall automation.
 - `config/overlay/`: server-root-relative config files merged into production.
 - `mods/workshop/`: official Palworld mod packages (`Info.json` required).
-- `mods/ue4ss-runtime/package/`: UE4SS proxy DLL + `ue4ss/` runtime tree.
+- `mods/ue4ss-runtime/package/`: UE4SS proxy DLL + `ue4ss/` runtime tree (`MemberVariableLayout.ini` required).
 - `mods/ue4ss/`: UE4SS Lua/BP mods and managed `mods.txt`.
 - `mods/paldefender/package/`: PalDefender binaries and config.
 
@@ -57,5 +57,6 @@ Current baseline: UE4SS experimental/prerelease channel (not legacy 3.0.1 stable
 - Palworld dedicated server docs: https://tech.palworldgame.com/dedicated-server-guide
 - UE4SS docs: https://docs.ue4ss.com/
 - UE4SS releases/prereleases (experimental): https://github.com/UE4SS-RE/RE-UE4SS/releases
+- UE4SS Palworld experimental release (includes MemberVariableLayout.ini): https://github.com/Okaetsu/RE-UE4SS/releases/tag/experimental-palworld
 - PalDefender repo/wiki: https://github.com/Ultimeit/PalDefender
 - PalDefender releases: https://github.com/Ultimeit/palguard/releases

@@ -59,6 +59,11 @@ if ($sourceItems.Count -eq 0) {
 }
 
 $sourceUE4SSDir = Join-Path $SourceUE4SSRuntimeDir "ue4ss"
+$expectedUE4SSFiles = @(
+    "UE4SS.dll",
+    "UE4SS-settings.ini",
+    "MemberVariableLayout.ini"
+)
 $proxyNames = @("dwmapi.dll", "xinput1_3.dll", "dinput8.dll")
 $sourceProxies = $proxyNames | ForEach-Object {
     $proxyPath = Join-Path $SourceUE4SSRuntimeDir $_
@@ -71,6 +76,16 @@ $sourceProxyNames = @($sourceProxies | ForEach-Object { [System.IO.Path]::GetFil
 if (-not $AllowMissingExpectedFiles) {
     if (-not (Test-Path -LiteralPath $sourceUE4SSDir)) {
         throw "UE4SS runtime package missing required folder: '$sourceUE4SSDir'."
+    }
+    $missingUE4SSFiles = @()
+    foreach ($requiredFile in $expectedUE4SSFiles) {
+        $requiredPath = Join-Path $sourceUE4SSDir $requiredFile
+        if (-not (Test-Path -LiteralPath $requiredPath)) {
+            $missingUE4SSFiles += $requiredFile
+        }
+    }
+    if ($missingUE4SSFiles.Count -gt 0) {
+        throw "UE4SS runtime package missing required file(s) under 'ue4ss': $($missingUE4SSFiles -join ', ')."
     }
     if ($sourceProxies.Count -eq 0) {
         throw "UE4SS runtime package missing proxy DLL (dwmapi.dll/xinput1_3.dll/dinput8.dll)."
@@ -136,7 +151,8 @@ Write-Host "Backup dir: $backupDir"
     (Join-Path $win64Dir "dwmapi.dll"),
     (Join-Path $win64Dir "xinput1_3.dll"),
     (Join-Path $win64Dir "dinput8.dll"),
-    (Join-Path $win64Dir "ue4ss\UE4SS.dll")
+    (Join-Path $win64Dir "ue4ss\UE4SS.dll"),
+    (Join-Path $win64Dir "ue4ss\MemberVariableLayout.ini")
 ) | ForEach-Object {
     if (Test-Path -LiteralPath $_) {
         $hash = Get-FileHash -LiteralPath $_ -Algorithm SHA256

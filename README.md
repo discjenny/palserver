@@ -88,9 +88,11 @@ Put files in:
 Expected package layout:
 - `mods/ue4ss-runtime/package/dwmapi.dll`
 - `mods/ue4ss-runtime/package/ue4ss/...`
+- `mods/ue4ss-runtime/package/ue4ss/MemberVariableLayout.ini` (required for current Palworld experimental compatibility)
 
 Source for UE4SS runtime (use compatible prerelease/experimental build):
 - https://github.com/UE4SS-RE/RE-UE4SS/releases
+- https://github.com/Okaetsu/RE-UE4SS/releases/tag/experimental-palworld
 
 ```powershell
 .\scripts\Deploy-UE4SSRuntime.ps1
